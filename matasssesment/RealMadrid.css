@@ -1,0 +1,31 @@
+body {
+  background-color: rgb(154, 137, 50);
+  display: flex;
+}
+.RealMadridPage {
+  display: flex;
+  flex-direction: column;
+}
+.Menu {
+  border: 2px solid black;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.RealMadridHeader {
+  text-align: center;
+  margin-top: 10px;
+  border: 4px solid rgb(0, 12, 141);
+}
+.RealMadridInfo {
+  border: 4px solid black;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 10px;
+}
+.RealMadridNews {
+  margin-top: 10px;
+  border: 4px solid rgb(0, 12, 141);
+}

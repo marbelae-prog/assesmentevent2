@@ -1,0 +1,32 @@
+body {
+  background-color: lightblue;
+  display: flex;
+}
+.ManchesterCityPage {
+  display: flex;
+  flex-direction: column;
+}
+.Menu {
+  border: 4px solid black;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+.ManchesterCityHeader {
+  text-align: center;
+  border: 4px solid black;
+  margin-top: 10px;
+}
+.ManchesterCityInfo {
+  border: 4px solid black;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 10px;
+}
+.ManchesterCityNews {
+  border: 4px solid black;
+  margin-top: 10px;
+}

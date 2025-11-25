@@ -1,0 +1,84 @@
+body {
+  background-color: rgb(168, 205, 191);
+}
+.Paginanoticias {
+  border: 4px solid black;
+}
+.Menu {
+  display: flex;
+  gap: 20px;
+  border: 1px solid black;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.Header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.Teams1 {
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border: 1px solid black;
+}
+.Teams2Info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border: 1px solid black;
+}
+.Teams2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 65px;
+  border: 1px solid black;
+  height: auto;
+}
+.Versus {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.Teams3Info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border: 1px solid black;
+  .RB {
+    display: flex;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    width: 200px;
+    height: 250px;
+  }
+  .bremen {
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px solid black;
+    margin: 10px;
+    padding: 10px;
+    width: 200px;
+    height: 250px;
+  }
+}
+.Teams3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 120px;
+  border: 1px solid black;
+  height: auto;
+}
+.Vs {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.bremen {
+  display: flex;
+  flex-wrap: wrap;
+}

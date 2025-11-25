@@ -1,0 +1,24 @@
+body {
+  background-color: rgb(187, 161, 120);
+}
+.PagComp {
+  border: 4px solid rgb(112, 85, 41);
+}
+.Menu {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.CompeHeader {
+  text-align: center;
+}
+.Compe {
+  margin: 40px;
+  gap: 80px;
+  justify-content: space-between;
+  display: flex;
+  flex-wrap: wrap;
+}

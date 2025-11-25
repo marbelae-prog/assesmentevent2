@@ -1,0 +1,35 @@
+body {
+  background-color: rgb(89, 178, 12);
+}
+.Main {
+  border: 4px solid rgb(59, 173, 17);
+}
+.Menu {
+  border: 2px solid black;
+  padding: 10px;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.Header {
+  text-align: center;
+}
+.Samsunspor {
+  border: 2px solid black;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+.Celje {
+  border: 2px solid black;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+}
+.Mainz {
+  border: 2px solid black;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+}
